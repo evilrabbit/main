@@ -31,6 +31,19 @@ const nextConfig = {
         destination: "/lifeline/2026/world-cup",
         permanent: true,
       },
+      // /nirvana now serves the embedded framing itself, so the separate
+      // /nirvana/embed page is gone. The URL was live, so it points at the
+      // one that replaced it rather than 404ing.
+      {
+        source: "/nirvana/embed",
+        destination: "/nirvana",
+        permanent: true,
+      },
+      {
+        source: "/lifeline/nirvana/embed",
+        destination: "/lifeline/nirvana",
+        permanent: true,
+      },
     ]
   },
 }
