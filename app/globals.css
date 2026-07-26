@@ -108,6 +108,19 @@ html.lifeline-scroll::-webkit-scrollbar {
 
 .lifeline-labels.is-pinned {
     z-index: 20;
+    /* The label column reserves LIFELINE_STICKY_SHIELD_WIDTH at the head of
+       the track, but the registry never paints that shield — so once the
+       track scrolls, marker text slides under the pinned column and
+       collides with "Age" and "Years". Paint it. Pure white/black rather
+       than hsl(var(--background)): every Lifeline page frames itself with
+       `bg-white dark:bg-black`, and the shield has to match the surface it
+       sits on exactly or its edge shows. Port this upstream to the registry
+       so the next sync doesn't drop it. */
+    background-color: #fff;
+}
+
+.dark .lifeline-labels.is-pinned {
+    background-color: #000;
 }
 
 @keyframes lifeline-rail-draw {
@@ -172,33 +185,4 @@ body {
   /* Every themed surface fades on the same 300ms clock — matching the
      marker hover transitions — so theme changes move as one. */
   transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-@theme inline {
-  @keyframes lifeline-rail-draw {
-  from {
-    transform: scaleX(0);
-    }
-  to {
-    transform: scaleX(1);
-    }
-  }
-  @keyframes lifeline-marker-in {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 6px, 0);
-    }
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-    }
-  }
-  @keyframes lifeline-labels-in {
-  from {
-    opacity: 0;
-    }
-  to {
-    opacity: 1;
-    }
-  }
 }
