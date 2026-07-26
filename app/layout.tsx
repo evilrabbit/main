@@ -1,5 +1,6 @@
 import type React from "react"
 import { Inter } from "next/font/google"
+import { GeistSans } from "geist/font/sans"
 import "./globals.css"
 import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/next"
@@ -44,7 +45,13 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
+      {/*
+        Inter stays the site's font. GeistSans.variable only declares
+        `--font-geist-sans` — it sets no font-family of its own — and the
+        Lifeline's `.lifeline-typeset` rule needs that var to exist to
+        resolve to Geist rather than falling through to system sans.
+      */}
+      <body className={`${inter.className} ${GeistSans.variable}`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

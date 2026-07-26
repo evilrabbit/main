@@ -106,38 +106,25 @@ html.lifeline-scroll::-webkit-scrollbar {
   display: none;
 }
 
-/* The label column reserves LIFELINE_STICKY_SHIELD_WIDTH at the head of the
-   track, but the registry never paints that shield — so once the track
-   scrolls, marker text slides under the pinned column and collides with
-   "Age" and "Years". Paint it. Pure white/black rather than
-   hsl(var(--background)): every Lifeline page frames itself with
-   `bg-white dark:bg-black`, and the shield has to match the surface it sits
-   on exactly or its edge shows.
-
-   Painted always, not only when pinned, and carrying the same 300ms clock as
-   html/body and every other themed surface. Both halves matter:
-
-   - Without the transition the shield snaps between #fff and #000 while the
-     page behind it is still crossfading, so a theme switch flashes a hard
-     box behind Age/Years for ~150ms.
-   - Scoping the paint to .is-pinned would put that transition on the pin
-     itself, fading the shield up from transparent over 300ms and letting
-     text through underneath it while it did. Unpinned the column sits at the
-     head of the track with nothing behind it, so painting it there costs
-     nothing.
-
-   Port this upstream to the registry so the next sync doesn't drop it. */
-.lifeline-labels {
-    background-color: #fff;
-    transition: background-color 300ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.dark .lifeline-labels {
-    background-color: #000;
-}
-
+/* The sticky label column's shield — painted and faded — now lives in
+   lifeline-desktop.tsx as `bg-white transition-colors duration-300
+   dark:bg-black`, so it installs with the component instead of having to be
+   restated here. Only the stacking order is left, which is what the
+   registry's css payload carries. */
 .lifeline-labels.is-pinned {
     z-index: 20;
+}
+
+/* The timeline typesets itself rather than inheriting the host's font: this
+   app sets Inter on <body>, and the Lifeline pages only reach Geist because
+   each one puts GeistSans.className on its own container. `--font-geist-sans`
+   is defined on <body> in app/layout.tsx purely so this resolves — without
+   it the var is missing, the literal "Geist" family isn't what next/font
+   registers, and the whole timeline silently falls back to system sans. */
+.lifeline-typeset {
+    --lifeline-font: var(--font-geist-sans, "Geist"), "Geist Fallback",
+        ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--lifeline-font);
 }
 
 @keyframes lifeline-rail-draw {
