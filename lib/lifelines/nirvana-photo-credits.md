@@ -57,3 +57,55 @@ describes.
 - **Steve Fisk** — the only Commons image has two people in frame and cannot be disambiguated.
 
 These seven render as initials, which is the component's fallback when `photo` is unset.
+
+## Moment imagery (venues, cities, bands)
+
+Fetched from Wikimedia Commons; subject must be named in the event text.
+These are contemporary photographs of the named places and acts, not
+period photographs of the events themselves.
+
+| File | Subject | License | Author | Source |
+| --- | --- | --- | --- | --- |
+| `aberdeen-1.jpg` | Aberdeen, Washington | CC BY 3.0 | Kira Picabo | https://commons.wikimedia.org/wiki/File:Aberdeen,_WA,_USA_-_panoramio_(15).jpg |
+| `aberdeen-2.jpg` | Aberdeen, Washington | CC BY-SA 3.0 | Joe Mabel | https://commons.wikimedia.org/wiki/File:Aberdeen,_WA_-_Sam_Benn_Park_01.jpg |
+| `amsterdam.jpg` | Amsterdam | CC BY-SA 4.0 | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Begijnhof_--_2015_--_7215-8.jpg |
+| `astoria-london.jpg` | the Astoria, London | CC BY-SA 3.0 | Fallschirmjäger | https://commons.wikimedia.org/wiki/File:Astoria_theatre_london_oct_2008.jpg |
+| `atlanta.jpg` | Atlanta | CC0 | brandon walker | https://commons.wikimedia.org/wiki/File:Atlanta_Skyline_from_Mableton.jpg |
+| `bellingham.jpg` | Bellingham, Washington | CC BY-SA 4.0 | Nick Kelly / Faithlife Corporation | https://commons.wikimedia.org/wiki/File:Aerial_View_of_Bellingham,_Washington.jpg |
+| `birmingham.jpg` | Birmingham, England | CC BY 3.0 | Rcsprinter123 | https://commons.wikimedia.org/wiki/File:Town_Hall_tram_stop,_Birmingham.jpg |
+| `boise.jpg` | Boise | CC BY-SA 4.0 | Frank Schulenburg | https://commons.wikimedia.org/wiki/File:House_of_Representatives_Chamber,_Idaho_State_Capitol.jpg |
+| `chicago.jpg` | Chicago | CC BY-SA 4.0 | Daniel Schwen | https://commons.wikimedia.org/wiki/File:Chicago_Grant_Park_night_pano.jpg |
+| `courtney-love-1.jpg` | Courtney Love | CC BY 2.0 | Andrea Fleming | https://commons.wikimedia.org/wiki/File:Courtney_Love_(17269704453).jpg |
+| `evergreen-1.jpg` | Evergreen State College | CC BY 3.0 | Farwestern Photo by Gregg M. Erickson | https://commons.wikimedia.org/wiki/File:The_Evergreen_State_College.jpg |
+| `evergreen-2.jpg` | Evergreen State College | CC0 | Wikideas1 | https://commons.wikimedia.org/wiki/File:Washington_Colleges.webp |
+| `houston.jpg` | Houston | CC BY 4.0 | David Daniel Turner | https://commons.wikimedia.org/wiki/File:Downtown_Houston,_TX_Skyline_-_2018.jpg |
+| `london-1.jpg` | London | CC BY 3.0 | Diliff | https://commons.wikimedia.org/wiki/File:London_Thames_Sunset_panorama_-_Feb_2008.jpg |
+| `los-angeles-2.jpg` | Los Angeles | CC0 | Elizabeth Holloway | https://commons.wikimedia.org/wiki/File:Downtown_Los_Angeles_Through_Pollution_Haze_2023.jpg |
+| `madison.jpg` | Madison, Wisconsin | CC BY-SA 4.0 | Michael Barera | https://commons.wikimedia.org/wiki/File:Madison_August_2022_064_(Wisconsin_Masonic_Center).jpg |
+| `melvins-1.jpg` | the Melvins | CC BY 2.0 | Peter Alfred Hess | https://commons.wikimedia.org/wiki/File:Buzz_Osborne_The_Melvins_Live_@_Slim%27s_03.jpg |
+| `melvins-2.jpg` | the Melvins | CC BY 2.0 | Peter Alfred Hess | https://commons.wikimedia.org/wiki/File:Buzz_Osborne_of_The_Melvins_Live_@_Slim%27s_01.jpg |
+| `minneapolis.jpg` | Minneapolis | CC BY-SA 4.0 | Michael Barera | https://commons.wikimedia.org/wiki/File:Minneapolis_April_2025_11_(Minneapolis_City_Hall).jpg |
+| `mudhoney-1.jpg` | Mudhoney | CC BY-SA 4.0 | RemaG | https://commons.wikimedia.org/wiki/File:Mudhoney_La_Spezia_Italy.jpg |
+| `mudhoney-2.jpg` | Mudhoney | CC BY-SA 2.0 | Daigo Oliva from São Paulo, Brasil | https://commons.wikimedia.org/wiki/File:Mudhoney.jpg |
+| `new-york-1.jpg` | New York City | CC BY-SA 4.0 | Frank Schulenburg | https://commons.wikimedia.org/wiki/File:Brooklyn_Diner,_New_York_City_(2024)-L1006207.jpg |
+| `olympia-1.jpg` | Olympia, Washington | Public domain | w:Eli Sheldon Glover | https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_the_city_of_Olympia,_East_Olympia_and_Tumwater,_Puget_Sound,_Washington_Territory,_1879.jpg |
+| `olympia-3.jpg` | Olympia, Washington | Public domain | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Mt._Rainier_and_Olympic_Range,_Olympia,_Washington,_circa_1916.jpg |
+| `portland-2.jpg` | Portland, Oregon | CC BY 2.0 | Tony Webster | https://commons.wikimedia.org/wiki/File:Downtown_Portland_Oregon_in_a_Storm.jpg |
+| `portland-3.jpg` | Portland, Oregon | CC BY-SA 4.0 | Frank Schulenburg | https://commons.wikimedia.org/wiki/File:Kelly%E2%80%99s_Olympian_Bar_%26_Diner,_Portland_(2024)-L1006267.jpg |
+| `portland-4.jpg` | Portland, Oregon | CC BY-SA 4.0 | PortlandAppraisalBlog | https://commons.wikimedia.org/wiki/File:Grain_silos_Portland_Oregon_marine_conveyors_over_Willamette_River_2025.jpg |
+| `rome.jpg` | Rome | CC0 | Jebulon | https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_dusk,_Rome,_Italy.jpg |
+| `san-diego.jpg` | San Diego | CC BY-SA 4.0 | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:San_Diego_(California,_USA),_Embarcadero_--_2012_--_5405.jpg |
+| `san-francisco-1.jpg` | San Francisco | CC BY-SA 4.0 | Daniel L. Lu (user:dllu)
+
+
+Camera location37° 49′ 39.52″ N,  | https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_and_San_Francisco_skyline_from_Hawk_Hill_at_Blue_Hour_dllu.jpg |
+| `san-francisco-2.jpg` | San Francisco | CC BY 2.5 | Christian Mehlführer, User:Chmehl | https://commons.wikimedia.org/wiki/File:SanFrancisco_from_TwinPeaks_dusk_MC.jpg |
+| `seattle-1.jpg` | Seattle | CC BY-SA 4.0 | Buiobuione | https://commons.wikimedia.org/wiki/File:Buiobuione-Skyline_of_Seattle_Washington_State_USA-01.jpg |
+| `seattle-2.jpg` | Seattle | CC BY-SA 3.0 | Cacophony | https://commons.wikimedia.org/wiki/File:SeattleI5Skyline.jpg |
+| `seattle-3.jpg` | Seattle | CC BY-SA 4.0 | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Seattle_(WA,_USA),_Skyline_--_2022_--_1803.jpg |
+| `seattle-4.jpg` | Seattle | CC BY-SA 4.0 | Daniel Schwen | https://commons.wikimedia.org/wiki/File:Seattle_3.jpg |
+| `seattle-5.jpg` | Seattle | CC BY-SA 4.0 | Daniel Schwen | https://commons.wikimedia.org/wiki/File:Seattle_4.jpg |
+| `sonic-youth-1.jpg` | Sonic Youth | CC BY-SA 3.0 | No machine-readable author provided. Andersju assumed (based | https://commons.wikimedia.org/wiki/File:Sonic_Youth_live_20050707.jpg |
+| `tacoma-1.jpg` | Tacoma, Washington | CC BY-SA 4.0 | Bobjgalindo | https://commons.wikimedia.org/wiki/File:A_view_of_Tacoma_from_the_industrial_zone.jpg |
+| `tijuana.jpg` | Tijuana | CC BY-SA 4.0 | Tomascastelazo | https://commons.wikimedia.org/wiki/File:Mexico-US_border_at_Tijuana.jpg |
+| `vancouver.jpg` | Vancouver | CC BY-SA 4.0 | Michal Klajban | https://commons.wikimedia.org/wiki/File:Campsite_at_Mystic_Beach,_Vancouver_Island,_Canada.jpg |

@@ -85,7 +85,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1979-06": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-1.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-1.jpg",
+        alt: "Seattle",
+        x: 0.18,
+        y: 330,
+        rotate: -7,
+      },
     ],
     id: "custody",
     events: [
@@ -163,7 +169,13 @@ const milestones: LifelineMonthMilestones = {
   // ─── 1987: four names, one band ───────────────────────────────────
   "1987-01": {
     photos: [
-      { src: "/images/moments/nirvana/aberdeen-1.jpg", alt: "Aberdeen, Washington" },
+      {
+        src: "/images/moments/nirvana/aberdeen-1.jpg",
+        alt: "Aberdeen, Washington",
+        x: 0.66,
+        y: 456,
+        rotate: 5,
+      },
     ],
     id: "formation",
     events: [
@@ -198,7 +210,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1987-05": {
     photos: [
-      { src: "/images/moments/nirvana/olympia-1.jpg", alt: "Olympia, Washington" },
+      {
+        src: "/images/moments/nirvana/olympia-1.jpg",
+        alt: "Olympia, Washington",
+        x: 0.46,
+        y: 372,
+        rotate: -4,
+      },
     ],
     id: "kaos",
     events: [
@@ -247,7 +265,13 @@ const milestones: LifelineMonthMilestones = {
   // ─── 1988: becoming Nirvana ───────────────────────────────────────
   "1988-01": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-3.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-3.jpg",
+        alt: "Seattle",
+        x: 0.25,
+        y: 498,
+        rotate: 8,
+      },
     ],
     id: "dale-demo",
     events: [
@@ -272,7 +296,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1988-03": {
     photos: [
-      { src: "/images/moments/nirvana/olympia-1.jpg", alt: "Olympia, Washington" },
+      {
+        src: "/images/moments/nirvana/olympia-1.jpg",
+        alt: "Olympia, Washington",
+        x: 0.73,
+        y: 414,
+        rotate: -6,
+      },
     ],
     id: "nirvana",
     events: [
@@ -296,7 +326,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1988-05": {
     photos: [
-      { src: "/images/moments/nirvana/olympia-3.jpg", alt: "Olympia, Washington" },
+      {
+        src: "/images/moments/nirvana/olympia-3.jpg",
+        alt: "Olympia, Washington",
+        x: 0.52,
+        y: 330,
+        rotate: 3,
+      },
     ],
     id: "chad",
     events: [
@@ -350,7 +386,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1988-10": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-5.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-5.jpg",
+        alt: "Seattle",
+        x: 0.32,
+        y: 456,
+        rotate: -7,
+      },
     ],
     id: "butthole",
     events: [
@@ -391,7 +433,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1988-12": {
     photos: [
-      { src: "/images/moments/nirvana/aberdeen-1.jpg", alt: "Aberdeen, Washington" },
+      {
+        src: "/images/moments/nirvana/aberdeen-1.jpg",
+        alt: "Aberdeen, Washington",
+        x: 0.8,
+        y: 372,
+        rotate: 5,
+      },
     ],
     id: "bleach-sessions",
     events: [
@@ -427,7 +475,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1989-02": {
     photos: [
-      { src: "/images/moments/nirvana/evergreen-2.jpg", alt: "Evergreen State College" },
+      {
+        src: "/images/moments/nirvana/evergreen-2.jpg",
+        alt: "Evergreen State College",
+        x: 0.59,
+        y: 498,
+        rotate: -4,
+      },
     ],
     id: "feb-89",
     events: [
@@ -472,7 +526,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1989-06": {
     photos: [
-      { src: "/images/moments/nirvana/san-francisco-2.jpg", alt: "San Francisco" },
+      {
+        src: "/images/moments/nirvana/san-francisco-2.jpg",
+        alt: "San Francisco",
+        x: 0.39,
+        y: 414,
+        rotate: 8,
+      },
     ],
     id: "bleach",
     events: [
@@ -525,7 +585,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1989-08": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-4.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-4.jpg",
+        alt: "Seattle",
+        x: 0.18,
+        y: 330,
+        rotate: -6,
+      },
     ],
     id: "jury",
     events: [
@@ -557,7 +623,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1989-10": {
     photos: [
-      { src: "/images/moments/nirvana/boise.jpg", alt: "Boise" },
+      {
+        src: "/images/moments/nirvana/boise.jpg",
+        alt: "Boise",
+        x: 0.66,
+        y: 456,
+        rotate: 3,
+      },
     ],
     id: "europe",
     events: [
@@ -597,7 +669,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1989-12": {
     photos: [
-      { src: "/images/moments/nirvana/london-1.jpg", alt: "London" },
+      {
+        src: "/images/moments/nirvana/london-1.jpg",
+        alt: "London",
+        x: 0.46,
+        y: 372,
+        rotate: -7,
+      },
     ],
     id: "lame-fest-uk",
     events: [
@@ -631,7 +709,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1990-02": {
     photos: [
-      { src: "/images/moments/nirvana/portland-4.jpg", alt: "Portland, Oregon" },
+      {
+        src: "/images/moments/nirvana/portland-4.jpg",
+        alt: "Portland, Oregon",
+        x: 0.25,
+        y: 498,
+        rotate: 5,
+      },
     ],
     id: "west-coast-90",
     events: [
@@ -681,7 +765,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1990-04": {
     photos: [
-      { src: "/images/moments/nirvana/madison.jpg", alt: "Madison, Wisconsin" },
+      {
+        src: "/images/moments/nirvana/madison.jpg",
+        alt: "Madison, Wisconsin",
+        x: 0.73,
+        y: 414,
+        rotate: -4,
+      },
     ],
     id: "smart",
     events: [
@@ -721,7 +811,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1990-07": {
     photos: [
-      { src: "/images/moments/nirvana/mudhoney-1.jpg", alt: "Mudhoney" },
+      {
+        src: "/images/moments/nirvana/mudhoney-1.jpg",
+        alt: "Mudhoney",
+        x: 0.52,
+        y: 330,
+        rotate: 8,
+      },
     ],
     id: "sliver-session",
     events: [
@@ -750,7 +846,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1990-09": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-1.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-1.jpg",
+        alt: "Seattle",
+        x: 0.32,
+        y: 456,
+        rotate: -6,
+      },
     ],
     id: "grohl",
     events: [
@@ -803,7 +905,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1990-11": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-2.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-2.jpg",
+        alt: "Seattle",
+        x: 0.8,
+        y: 372,
+        rotate: 3,
+      },
     ],
     id: "off-ramp",
     events: ["November 25: the Off Ramp in Seattle."],
@@ -832,7 +940,13 @@ const milestones: LifelineMonthMilestones = {
   // ─── 1991: Nevermind ──────────────────────────────────────────────
   "1991-01": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-3.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-3.jpg",
+        alt: "Seattle",
+        x: 0.59,
+        y: 498,
+        rotate: -7,
+      },
     ],
     id: "splits",
     events: [
@@ -867,7 +981,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1991-04": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-4.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-4.jpg",
+        alt: "Seattle",
+        x: 0.39,
+        y: 414,
+        rotate: 5,
+      },
     ],
     id: "dgc-signed",
     events: [
@@ -887,7 +1007,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1991-06": {
     photos: [
-      { src: "/images/moments/nirvana/evergreen-2.jpg", alt: "Evergreen State College" },
+      {
+        src: "/images/moments/nirvana/evergreen-2.jpg",
+        alt: "Evergreen State College",
+        x: 0.18,
+        y: 330,
+        rotate: -4,
+      },
     ],
     id: "mixing",
     events: [
@@ -909,7 +1035,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1991-09": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-5.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-5.jpg",
+        alt: "Seattle",
+        x: 0.66,
+        y: 456,
+        rotate: 8,
+      },
     ],
     id: "nevermind",
     events: [
@@ -935,7 +1067,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1991-11": {
     photos: [
-      { src: "/images/moments/nirvana/astoria-london.jpg", alt: "the Astoria, London" },
+      {
+        src: "/images/moments/nirvana/astoria-london.jpg",
+        alt: "the Astoria, London",
+        x: 0.46,
+        y: 372,
+        rotate: -6,
+      },
     ],
     id: "europe-91",
     events: [
@@ -961,7 +1099,13 @@ const milestones: LifelineMonthMilestones = {
   // ─── 1992: the year it got away from them ─────────────────────────
   "1992-01": {
     photos: [
-      { src: "/images/moments/nirvana/melvins-1.jpg", alt: "the Melvins" },
+      {
+        src: "/images/moments/nirvana/melvins-1.jpg",
+        alt: "the Melvins",
+        x: 0.25,
+        y: 498,
+        rotate: 3,
+      },
     ],
     id: "number-one",
     events: [
@@ -993,7 +1137,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1992-04": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-2.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-2.jpg",
+        alt: "Seattle",
+        x: 0.73,
+        y: 414,
+        rotate: -7,
+      },
     ],
     id: "laundry-room",
     events: [
@@ -1018,7 +1168,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1992-08": {
     photos: [
-      { src: "/images/moments/nirvana/los-angeles-2.jpg", alt: "Los Angeles" },
+      {
+        src: "/images/moments/nirvana/los-angeles-2.jpg",
+        alt: "Los Angeles",
+        x: 0.52,
+        y: 330,
+        rotate: 5,
+      },
     ],
     id: "reading",
     events: [
@@ -1044,7 +1200,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1992-10": {
     photos: [
-      { src: "/images/moments/nirvana/bellingham.jpg", alt: "Bellingham, Washington" },
+      {
+        src: "/images/moments/nirvana/bellingham.jpg",
+        alt: "Bellingham, Washington",
+        x: 0.32,
+        y: 456,
+        rotate: -4,
+      },
     ],
     id: "argentina",
     events: [
@@ -1096,7 +1258,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1993-04": {
     photos: [
-      { src: "/images/moments/nirvana/chicago.jpg", alt: "Chicago" },
+      {
+        src: "/images/moments/nirvana/chicago.jpg",
+        alt: "Chicago",
+        x: 0.8,
+        y: 372,
+        rotate: 8,
+      },
     ],
     id: "unreleasable",
     events: [
@@ -1115,7 +1283,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1993-06": {
     photos: [
-      { src: "/images/moments/nirvana/seattle-2.jpg", alt: "Seattle" },
+      {
+        src: "/images/moments/nirvana/seattle-2.jpg",
+        alt: "Seattle",
+        x: 0.59,
+        y: 498,
+        rotate: -6,
+      },
     ],
     id: "arrest",
     events: [
@@ -1138,7 +1312,13 @@ const milestones: LifelineMonthMilestones = {
   },
   "1993-09": {
     photos: [
-      { src: "/images/moments/nirvana/courtney-love-1.jpg", alt: "Courtney Love" },
+      {
+        src: "/images/moments/nirvana/courtney-love-1.jpg",
+        alt: "Courtney Love",
+        x: 0.39,
+        y: 414,
+        rotate: 3,
+      },
     ],
     id: "in-utero",
     events: [
