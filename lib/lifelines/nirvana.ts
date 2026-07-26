@@ -92,6 +92,14 @@ const milestones: LifelineMonthMilestones = {
         y: 330,
         rotate: -7,
       },
+      {
+        src: "/images/moments/nirvana/kurt-house-aberdeen.jpg",
+        alt: "Kurt Cobain's childhood house on East 1st Street in Aberdeen, Washington",
+        x: 0.62,
+        y: 468,
+        rotate: 5,
+        width: 200,
+      },
     ],
     id: "custody",
     events: [
@@ -118,6 +126,16 @@ const milestones: LifelineMonthMilestones = {
     ],
   },
   "1981": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/kurt-1981-drums.jpg",
+        alt: "Kurt Cobain at the snare drum in a Montesano High School assembly, 1981",
+        x: 0.3,
+        y: 348,
+        rotate: -5,
+        width: 210,
+      },
+    ],
     id: "snare",
     events: [
       "He played snare drum in the Montesano school band — the only formal music training he ever had.",
@@ -407,6 +425,16 @@ const milestones: LifelineMonthMilestones = {
     ],
   },
   "1988-11": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/love-buzz-sleeve.jpg",
+        alt: "The Love Buzz / Big Cheese sleeve — Cobain, Novoselic and Channing photographed by Alice Wheeler",
+        x: 0.3,
+        y: 372,
+        rotate: 4,
+        width: 200,
+      },
+    ],
     id: "love-buzz",
     events: [
       "Their debut single: \"Love Buzz\", a Shocking Blue cover, backed with \"Big Cheese\" — a thousand hand-numbered copies for the Sub Pop Singles Club.",
@@ -1441,6 +1469,16 @@ const milestones: LifelineMonthMilestones = {
     ],
   },
   "1996-10": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/young-street-bridge.jpg",
+        alt: "Graffiti under the Young Street Bridge in Aberdeen, where it crosses the Wishkah",
+        x: 0.28,
+        y: 384,
+        rotate: -4,
+        width: 200,
+      },
+    ],
     id: "wishkah",
     events: [
       "October 1: From the Muddy Banks of the Wishkah, a live album of the loud version of the band, debuted at No. 1 — their third in a row.",

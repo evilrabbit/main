@@ -38,6 +38,32 @@ The Aberdeen sign is a 2014 photograph, not a period one — it stands in for
 the town, not the year. The VMA photo was taken on the night the event
 describes.
 
+## The band itself (floating cards)
+
+Free-licensed photographs of Nirvana barely exist. Commons' `Nirvana
+(band)`, `Kurt Cobain` and `Krist Novoselic` categories hold fifty files
+between them and not one usable live shot of the three of them playing —
+which is why the rest of this timeline leans on cities and venues. These
+four are the exceptions, and they are always visible rather than on hover
+because they are the only images here actually of the band or of Kurt.
+
+| Moment | File | License | Author | Source |
+| --- | --- | --- | --- | --- |
+| Montesano school band, 1981 | `moments/nirvana/kurt-1981-drums.jpg` | Public domain (PD-US, no notice) | Montesano High School | https://commons.wikimedia.org/wiki/File:Cobain_1981.png |
+| Love Buzz / Big Cheese sleeve, Nov 1988 | `moments/nirvana/love-buzz-sleeve.jpg` | Public domain (PD-US, no notice) | Alice Wheeler | https://commons.wikimedia.org/wiki/File:Nirvana_-_Love_Buzz_Big_Cheese_front_cover.jpg |
+| Kurt's house, Aberdeen | `moments/nirvana/kurt-house-aberdeen.jpg` | CC BY 4.0 | Thayne Tuason | https://commons.wikimedia.org/wiki/File:Kurt_Cobains_House_Aberdeen_2020.jpg |
+| Under the Young Street Bridge | `moments/nirvana/young-street-bridge.jpg` | CC BY-SA 4.0 | Bri | https://commons.wikimedia.org/wiki/File:Under_the_Young_Street_Bridge.jpg |
+
+The 1981 drum photo and the Love Buzz sleeve are period images: Kurt at the
+snare in a school assembly, and the band as Sub Pop first sold them. Both
+are public domain under PD-US-no-notice — published in the US before 1989
+without a copyright notice — which is a specific rationale, not the blanket
+"it's cover art" claim rejected below. The Love Buzz photographer, Alice
+Wheeler, is the same one credited for Chad Channing's photo above.
+
+The house and the bridge are contemporary photographs of places that are
+specifically Kurt's, not stand-ins for a town.
+
 ### Considered and rejected
 
 - **`Kurt Cobain 1992.jpg`** / **`Kurt Cobain in 1992.jpg`** — same
@@ -46,7 +72,19 @@ describes.
 - **Album and single artwork** (Bleach, Nevermind, the Sub Pop sleeves and
   labels) — Commons carries a good deal of it, but as cover art it is not
   freely licensed for reuse here. This is why the record releases have no
-  hover image while smaller moments do.
+  hover image while smaller moments do. The Love Buzz sleeve above is the
+  one exception, and only because it carries its own PD-US-no-notice
+  rationale rather than a fair-use claim.
+- **`Kurtcobain.png`** — public domain, 1085×1450, and the best-resolution
+  Kurt on Commons, but its own description says "better quality by AI". An
+  upscale, not a photograph.
+- **`KurtKouchPRM.jpg`** — CC0 and 2693×1686, but it is a 2024 photograph
+  of the couch Kurt was once photographed on, not of him.
+- **Krist Novoselic portraits** — a dozen of them, well licensed, all shot
+  between 2007 and 2024. None are period.
+- **The 1986 mugshot** (`Cobainmugshot1986.jpg`, public domain) — usable,
+  but the arrest it documents is not an event on this timeline, and the
+  house rule here is that a photo's subject must be named in the text.
 
 ## Not included
 
