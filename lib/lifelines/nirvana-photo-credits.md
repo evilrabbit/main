@@ -69,12 +69,10 @@ specifically Kurt's, not stand-ins for a town.
 - **`Kurt Cobain 1992.jpg`** / **`Kurt Cobain in 1992.jpg`** — same
   photographer and night as the VMA shot, both correctly licensed, but
   139×264 and 146×259. Too small to fill a hover card.
-- **Album and single artwork** (Bleach, Nevermind, the Sub Pop sleeves and
-  labels) — Commons carries a good deal of it, but as cover art it is not
-  freely licensed for reuse here. This is why the record releases have no
-  hover image while smaller moments do. The Love Buzz sleeve above is the
-  one exception, and only because it carries its own PD-US-no-notice
-  rationale rather than a fair-use claim.
+- **Sub Pop labels and promotional artwork** — Commons carries some of it,
+  but not freely licensed, and none of it is load-bearing the way a release's
+  own cover is. Release covers themselves are no longer rejected; see the
+  non-free section below.
 - **`Kurtcobain.png`** — public domain, 1085×1450, and the best-resolution
   Kurt on Commons, but its own description says "better quality by AI". An
   upscale, not a photograph.
@@ -147,3 +145,44 @@ Camera location37° 49′ 39.52″ N,  | https://commons.wikimedia.org/wiki/F
 | `tacoma-1.jpg` | Tacoma, Washington | CC BY-SA 4.0 | Bobjgalindo | https://commons.wikimedia.org/wiki/File:A_view_of_Tacoma_from_the_industrial_zone.jpg |
 | `tijuana.jpg` | Tijuana | CC BY-SA 4.0 | Tomascastelazo | https://commons.wikimedia.org/wiki/File:Mexico-US_border_at_Tijuana.jpg |
 | `vancouver.jpg` | Vancouver | CC BY-SA 4.0 | Michal Klajban | https://commons.wikimedia.org/wiki/File:Campsite_at_Mystic_Beach,_Vancouver_Island,_Canada.jpg |
+
+## Release covers — non-free, used editorially
+
+Everything above this line is public domain or Creative Commons. **This
+section is not.** These nine covers are copyrighted artwork, reproduced here
+to identify the releases the timeline is about — the same editorial use
+Wikipedia and music writing make of them. They are deliberately *not*
+sourced from Commons, which does not host them; they come from the non-free
+files kept locally on English Wikipedia.
+
+Two things keep this narrow, and both matter if anyone revisits it:
+
+- **Low resolution on purpose.** Each was pulled at a ~300px thumbnail, not
+  the original — 14–52KB, enough to read as the cover on a 160px card and
+  useless as a substitute for the artwork. Resolution is one of the fair-use
+  factors, so please don't "upgrade" these.
+- **Identification, not decoration.** Each sits on the month of its own
+  release and nowhere else. A cover used as general wallpaper would be a
+  different and much weaker claim.
+
+The rightsholders are the labels (Sub Pop, DGC/Geffen, MCA) and the cover
+artists and photographers; Kurt Cobain painted the Incesticide cover
+himself. This is not a licence, and it isn't legal advice — if any
+rightsholder objects, delete the file and the card together.
+
+| Release | File | Source (en.wikipedia, non-free) |
+| --- | --- | --- |
+| Bleach, Jun 1989 | `moments/nirvana/cover-bleach.jpg` | https://en.wikipedia.org/wiki/File:Nirvana-Bleach.jpg |
+| Blew EP, Dec 1989 | `moments/nirvana/cover-blew-ep.jpg` | https://en.wikipedia.org/wiki/File:NirvanaBlewEP.jpg |
+| Nevermind, Sep 1991 | `moments/nirvana/cover-nevermind.jpg` | https://en.wikipedia.org/wiki/File:NirvanaNevermindalbumcover.jpg |
+| Hormoaning EP, Feb 1992 | `moments/nirvana/cover-hormoaning.jpg` | https://en.wikipedia.org/wiki/File:Australian_Hormoaning_Cover.jpg |
+| Incesticide, Dec 1992 | `moments/nirvana/cover-incesticide.jpg` | https://en.wikipedia.org/wiki/File:Nirvana-Incesticide.jpg |
+| In Utero, Sep 1993 | `moments/nirvana/cover-in-utero.jpg` | https://en.wikipedia.org/wiki/File:In_Utero_(Nirvana)_album_cover.jpg |
+| MTV Unplugged in New York, Nov 1994 | `moments/nirvana/cover-unplugged-in-new-york.jpg` | https://en.wikipedia.org/wiki/File:Nirvana_mtv_unplugged_in_new_york.png |
+| Singles box set, Nov 1995 | `moments/nirvana/cover-singles-box.jpg` | https://en.wikipedia.org/wiki/File:NirvanaSinglesBox.jpg |
+| From the Muddy Banks of the Wishkah, Oct 1996 | `moments/nirvana/cover-wishkah.jpg` | https://en.wikipedia.org/wiki/File:Nirvana-FromTheMuddyBanksOfTheWishkah.jpg |
+
+The Love Buzz single sleeve is *not* in this table: it sits in the free list
+above, on its own PD-US-no-notice rationale, and needs no fair-use claim.
+The Bleach remaster of Apr 1992 reuses the same cover as the 1989 release
+rather than carrying a second copy of it.

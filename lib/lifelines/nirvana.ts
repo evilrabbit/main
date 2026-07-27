@@ -555,6 +555,14 @@ const milestones: LifelineMonthMilestones = {
   "1989-06": {
     photos: [
       {
+        src: "/images/moments/nirvana/cover-bleach.jpg",
+        alt: "Bleach album cover",
+        x: 0.72,
+        y: 248,
+        rotate: -5,
+        width: 150,
+      },
+      {
         src: "/images/moments/nirvana/san-francisco-2.jpg",
         alt: "San Francisco",
         x: 0.39,
@@ -697,6 +705,14 @@ const milestones: LifelineMonthMilestones = {
   },
   "1989-12": {
     photos: [
+      {
+        src: "/images/moments/nirvana/cover-blew-ep.jpg",
+        alt: "Blew EP cover",
+        x: 0.78,
+        y: 248,
+        rotate: 4,
+        width: 150,
+      },
       {
         src: "/images/moments/nirvana/london-1.jpg",
         alt: "London",
@@ -1064,6 +1080,14 @@ const milestones: LifelineMonthMilestones = {
   "1991-09": {
     photos: [
       {
+        src: "/images/moments/nirvana/cover-nevermind.jpg",
+        alt: "Nevermind album cover",
+        x: 0.24,
+        y: 248,
+        rotate: -3,
+        width: 150,
+      },
+      {
         src: "/images/moments/nirvana/seattle-5.jpg",
         alt: "Seattle",
         x: 0.66,
@@ -1146,6 +1170,16 @@ const milestones: LifelineMonthMilestones = {
     ],
   },
   "1992-02": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/cover-hormoaning.jpg",
+        alt: "Hormoaning EP cover",
+        x: 0.42,
+        y: 248,
+        rotate: 5,
+        width: 150,
+      },
+    ],
     id: "hawaii",
     events: [
       "February 1–9: Melbourne, Canberra, two nights at Selina's in Sydney, Auckland.",
@@ -1251,6 +1285,16 @@ const milestones: LifelineMonthMilestones = {
     ],
   },
   "1992-12": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/cover-incesticide.jpg",
+        alt: "Incesticide album cover, painted by Kurt Cobain",
+        x: 0.4,
+        y: 248,
+        rotate: -4,
+        width: 150,
+      },
+    ],
     id: "incesticide",
     events: [
       "December 14: Incesticide collected the singles, B-sides and Peel sessions, largely to undercut the bootleggers. Kurt painted the cover and wrote liner notes telling anyone racist, sexist or homophobic to leave the band alone.",
@@ -1340,6 +1384,14 @@ const milestones: LifelineMonthMilestones = {
   },
   "1993-09": {
     photos: [
+      {
+        src: "/images/moments/nirvana/cover-in-utero.jpg",
+        alt: "In Utero album cover",
+        x: 0.74,
+        y: 248,
+        rotate: 3,
+        width: 150,
+      },
       {
         src: "/images/moments/nirvana/courtney-love-1.jpg",
         alt: "Courtney Love",
@@ -1450,6 +1502,16 @@ const milestones: LifelineMonthMilestones = {
     ],
   },
   "1994-11": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/cover-unplugged-in-new-york.jpg",
+        alt: "MTV Unplugged in New York album cover",
+        x: 0.38,
+        y: 248,
+        rotate: -6,
+        width: 150,
+      },
+    ],
     id: "unplugged-album",
     events: [
       "November 1: MTV Unplugged in New York debuted at No. 1 with 310,500 copies — their biggest opening week.",
@@ -1459,6 +1521,16 @@ const milestones: LifelineMonthMilestones = {
 
   // ─── Afterwards ───────────────────────────────────────────────────
   "1995-11": {
+    photos: [
+      {
+        src: "/images/moments/nirvana/cover-singles-box.jpg",
+        alt: "Singles box set cover",
+        x: 0.44,
+        y: 248,
+        rotate: 4,
+        width: 150,
+      },
+    ],
     id: "singles-box",
     events: ["November 6: the Singles box set."],
   },
@@ -1470,6 +1542,14 @@ const milestones: LifelineMonthMilestones = {
   },
   "1996-10": {
     photos: [
+      {
+        src: "/images/moments/nirvana/cover-wishkah.jpg",
+        alt: "From the Muddy Banks of the Wishkah album cover",
+        x: 0.66,
+        y: 248,
+        rotate: -3,
+        width: 150,
+      },
       {
         src: "/images/moments/nirvana/young-street-bridge.jpg",
         alt: "Graffiti under the Young Street Bridge in Aberdeen, where it crosses the Wishkah",
